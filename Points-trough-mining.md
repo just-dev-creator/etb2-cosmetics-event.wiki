@@ -1,0 +1,7 @@
+Action          | Points
+--------------- | ------
+Diamond ore     | 40
+Emerald ore     | 60
+Iron ore        | 10
+Coal ore        | 3
+Obsidian        | 5
