@@ -14,6 +14,7 @@ Creeper         | 4
 Phantom         | 3
 Skeleton        | 2
 Boat            | -2
+Villager        | -100
 
 <!-- Elder guardian so overrated -->
 **Important information:** Trapping mobs is **not** allowed! The team will remove points from players who are doing this. 
