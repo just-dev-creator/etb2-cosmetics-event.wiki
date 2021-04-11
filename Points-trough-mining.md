@@ -8,3 +8,4 @@ Obsidian        | 5
 Lapis ore       | 6
 Ancient debris  | 70
 Crying obsidian | -3
+Prismarine      | -2
