@@ -6,3 +6,4 @@ Iron ore        | 10
 Coal ore        | 3
 Obsidian        | 5
 Lapis ore       | 6
+Ancient debris  | 70
