@@ -6,6 +6,7 @@ Elder guardian  | 75
 Piglin brute    | 75
 Evoker          | 60
 Shulker         | 30
+Which           | 10
 Blaze           | 8
 Ghast           | 8
 Magma cube      | 8
