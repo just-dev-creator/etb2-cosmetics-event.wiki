@@ -6,6 +6,7 @@ Elder guardian  | 75
 Evoker          | 60
 Blaze           | 8
 Ghast           | 8
+Iron golem      | 5
 Creeper         | 4
 Phantom         | 3
 Skeleton        | 2
