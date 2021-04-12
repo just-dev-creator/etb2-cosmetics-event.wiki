@@ -9,8 +9,13 @@ Das Team versucht, die Informationen in diesem Wiki aktuell zu halten.
 ## Trapping und Vereinfachen der gestellten Aufgaben
 Das Trappen z.B. des Withers oder anderweitige starke Vereinfachungen der gestellten Aufgaben sind zu unterlassen. Die Organisation behält sich vor, Spielern Punkte zu entfernen. 
 
+## Umgehung des Idletimeouts
+Es ist während des gesamten Projekts untersagt, den Idletimeout von 10 Minuten zu umgehen. Dazu gehören u.a. Mods wie AutoReconnect oder AntiAFK, aber auch sog. Afk-Brunnen
+
+![Afk-Brunnen](https://i.ytimg.com/vi/IQeRbDeZAfA/hqdefault.jpg)
+
 ## Regeln des Minecraft- und Discord-Servers
 Anderweitig aufgestellte Regeln gelten weiterhin. 
 
 ## Resümee
-Das Regelwerk kann ohne entsprechende Information jederzeit geändert werden und wird von dem Organisations-Team ausgelegt.
+Das Regelwerk kann ohne entsprechende Information jederzeit geändert werden und wird von dem Organisations-Team ausgelegt. Weitere hier nicht aufgeführte Exploits (Seedexploit, Crashing, Lagging) können jederzeit vom Team geahndet werden. 
