@@ -1,7 +1,7 @@
 Action          | Points
 --------------- | ------
-Ancient debris  | 70
-Emerald ore     | 60
+Emerald ore     | 70
+Ancient debris  | 60
 Diamond ore     | 40
 Iron ore        | 10
 Lapis ore       | 6
