@@ -1,4 +1,4 @@
-Item                                                              | Price
+Product                                                           | Price
 ------------------------------------------------------------------|-------
 Spawn Zombie without ai                                           | 200
 Spawn Spider without ai                                           | 200
