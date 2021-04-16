@@ -17,6 +17,9 @@ Es ist während des gesamten Projekts untersagt, den Idletimeout von 10 Minuten 
 ## Bugs im Plugin
 Es ist jedem Spieler untersagt, etwaige Bugs im Plugin auszunutzen. Stattdessen wird er dazu aufgefordert, diese schnellstmöglich im [Issues-Tab](https://github.com/explorethebuild/etb2-cosmetics-event/issues) mit dem Tag "bug" zu melden. 
 
+## Werbung
+Es ist zu unterlassen, Werbung im Chat oder andere Weise zu publizieren. Der extra dafür erstellte Command zählt hierzu nicht. 
+
 ## Regeln des Minecraft- und Discord-Servers
 Anderweitig aufgestellte Regeln gelten weiterhin. 
 
